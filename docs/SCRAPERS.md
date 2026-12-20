@@ -22,7 +22,7 @@ Three sources, each with buy + rent variants. All HTTP goes through `curl_cffi.r
   skips reserved listings (`BusinessStatus.Id != 1`), and enriches every buy listing via `PropertyDetailByReference`.
 
 ## Casa Sapo (`yieldhunter/sources/casasapo/`)
-- Fetches `/{comprar|arrendar}-apartamentos/mais-baratos/{slug}/?sa=13[&pn=N]` with a polite `3.0s` delay and automatic
+- Fetches `/{comprar|alugar}-apartamentos/mais-baratos/{slug}/?sa=13[&pn=N]` with a polite `3.0s` delay and automatic
   backoff (`12s`, `25s`) on HTTP `429`.
 - Parses each `<div id="property_<UUID>" class="property">` card, combining embedded `<script type="application/ld+json">`
   (`RealEstateListing` price, `floorSize`, geo/address) with `.property-location`, `.property-features`, and the

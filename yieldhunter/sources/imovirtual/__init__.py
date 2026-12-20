@@ -17,6 +17,7 @@ class ImovirtualBaseScraper(Scraper):
     CITY_PATHS: dict = {}
     MIN_PRICE: int = 0
     MAX_PRICE: int = 0
+    LISTING_TYPE: str = "buy"
 
     def __init__(self, city: str):
         self.city = city
@@ -41,6 +42,7 @@ class ImovirtualBaseScraper(Scraper):
             target_city=self.city,
             min_price=self.MIN_PRICE,
             max_price=self.MAX_PRICE,
+            listing_type=self.LISTING_TYPE,
         )
 
     def enrich(self, listings: list[dict]) -> list[dict]:
@@ -64,6 +66,7 @@ class ImovirtualRentalScraper(ImovirtualBaseScraper):
     CITY_PATHS = RENTAL_CITY_PATHS
     MIN_PRICE = config.MIN_RENTAL_PRICE
     MAX_PRICE = config.MAX_RENTAL_PRICE
+    LISTING_TYPE = "rent"
 
     def enrich(self, listings: list[dict]) -> list[dict]:
         return listings

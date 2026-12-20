@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 from yieldhunter.analysis.rented import is_rented
+from yieldhunter.analysis.rooms import is_room_listing
 from yieldhunter.analysis.typology import rooms_word_to_typology as rooms_to_typology
 from yieldhunter.analysis.typology import typology_from_title
 from yieldhunter.config import MAX_PRICE, MIN_PRICE, PARISH_CITIES
@@ -56,6 +57,7 @@ def parse_listing(
     target_city: Optional[str] = None,
     min_price: Optional[int] = None,
     max_price: Optional[int] = None,
+    listing_type: str = "buy",
 ) -> Optional[dict]:
     resolved_min = min_price if min_price is not None else MIN_PRICE
     resolved_max = max_price if max_price is not None else MAX_PRICE
@@ -79,6 +81,16 @@ def parse_listing(
 
         title = item.get("title", "")
         description = item.get("shortDescription", "") or ""
+        property_type = ESTATE_MAP.get(item.get("estate"))
+        agency_name = (item.get("agency") or {}).get("name")
+        if listing_type == "rent" and is_room_listing(
+            title=title,
+            description=description,
+            url=url,
+            property_type=property_type,
+            agency=agency_name,
+        ):
+            return None
         area = item.get("areaInSquareMeters")
         ppm2 = (item.get("pricePerSquareMeter") or {}).get("value")
         location, neighborhood, city = build_location(item.get("location", {}))
@@ -106,7 +118,7 @@ def parse_listing(
             "location": location,
             "neighborhood": neighborhood,
             "city": city,
-            "property_type": ESTATE_MAP.get(item.get("estate")),
+            "property_type": property_type,
             "typology": rooms_to_typology(item.get("roomsNumber")) or typology_from_title(title),
             "floor": str(item["floorNumber"]) if item.get("floorNumber") is not None else None,
             "has_garage": "PARKING_SPOT" in tags or "garage" in " ".join(features).lower(),
@@ -128,13 +140,20 @@ def parse(
     target_city: Optional[str] = None,
     min_price: Optional[int] = None,
     max_price: Optional[int] = None,
+    listing_type: str = "buy",
 ) -> list[dict]:
     seen: set[str] = set()
     listings: list[dict] = []
 
     for response in responses:
         for item in response.get("items", []):
-            listing = parse_listing(item, target_city, min_price=min_price, max_price=max_price)
+            listing = parse_listing(
+                item,
+                target_city,
+                min_price=min_price,
+                max_price=max_price,
+                listing_type=listing_type,
+            )
             if not listing or listing["id"] in seen:
                 continue
             seen.add(listing["id"])

@@ -16,6 +16,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 from yieldhunter.analysis.rented import is_lifetime_rent, is_rented
+from yieldhunter.analysis.rooms import is_casasapo_apartment_type, is_room_listing
 from yieldhunter.analysis.typology import typology_from_title
 from yieldhunter.config import PARISH_CITIES
 from yieldhunter.sources.casasapo.constants import BASE_URL, SOURCE
@@ -186,6 +187,12 @@ def parse_card(
         title = main.get("name") or card.get("type_text") or ""
         title = html_lib.unescape(title).strip()
         description = card.get("description") or _clean_html_text(main.get("description") or "")
+
+        seller_name = (offers.get("seller") or {}).get("name") if isinstance(offers, dict) else None
+        if not is_casasapo_apartment_type(card.get("type_text") or title, url):
+            return None
+        if is_rent and is_room_listing(title=title, description=description, url=url, agency=seller_name):
+            return None
 
         ld_addr = ((main.get("availableAtOrFrom") or {}).get("address")) or {}
         location, neighborhood, city = _parse_location(card.get("location_text") or "", ld_addr)

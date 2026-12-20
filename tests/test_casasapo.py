@@ -37,7 +37,7 @@ class TestCasaSapoConfiguration:
         )
         assert (
             build_search_url("Ermesinde", "rent", page=3)
-            == "https://casa.sapo.pt/arrendar-apartamentos/mais-baratos/valongo/ermesinde/?sa=13&pn=3"
+            == "https://casa.sapo.pt/alugar-apartamentos/mais-baratos/valongo/ermesinde/?sa=13&pn=3"
         )
         with pytest.raises(ValueError, match="Unsupported Casa Sapo city"):
             build_search_url("Lisboa", "buy")

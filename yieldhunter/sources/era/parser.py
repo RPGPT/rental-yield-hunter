@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 from yieldhunter.analysis.rented import is_rented
+from yieldhunter.analysis.rooms import is_room_listing
 from yieldhunter.analysis.typology import rooms_int_to_typology as _typology_from_rooms
 from yieldhunter.analysis.typology import typology_from_title as _typology_from_title
 from yieldhunter.config import PARISH_CITIES
@@ -100,6 +101,16 @@ def parse_listing(
         rooms = item.get("Rooms")
         parking = item.get("Parking")
         property_type_str = item.get("PropertyType") or ""
+        property_type = PROPERTY_TYPE_MAP.get(property_type_str, property_type_str.lower() or None)
+        agency_name = item.get("AgencyName") or (item.get("Agency") or {}).get("Name")
+        if is_rent and is_room_listing(
+            title=title,
+            description="",
+            url=url,
+            property_type=property_type,
+            agency=agency_name,
+        ):
+            return None
 
         price_per_m2 = round(price / int(area), 2) if area else None
         now = datetime.now(timezone.utc)
@@ -117,7 +128,7 @@ def parse_listing(
             "location": location,
             "neighborhood": neighborhood,
             "city": city,
-            "property_type": PROPERTY_TYPE_MAP.get(property_type_str, property_type_str.lower() or None),
+            "property_type": property_type,
             "typology": _typology_from_rooms(rooms) or _typology_from_title(title),
             "floor": str(floor_val) if floor_val is not None else None,
             "has_garage": bool(parking) and int(parking) > 0 if parking is not None else False,

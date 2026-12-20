@@ -26,7 +26,7 @@ def build_search_url(city: str, listing_type: str = "buy", page: int = 1, city_s
     slugs = city_slugs if city_slugs is not None else CITY_SLUGS
     if city not in slugs:
         raise ValueError(f"Unsupported Casa Sapo city: {city!r}. Supported: {list(slugs)}")
-    action = "arrendar-apartamentos" if listing_type == "rent" else "comprar-apartamentos"
+    action = "alugar-apartamentos" if listing_type == "rent" else "comprar-apartamentos"
     url = f"{BASE_URL}/{action}/mais-baratos/{slugs[city]}/?sa={PORTO_DISTRICT_CODE}"
     if page > 1:
         url += f"&pn={page}"
