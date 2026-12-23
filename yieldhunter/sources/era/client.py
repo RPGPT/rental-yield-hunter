@@ -20,7 +20,7 @@ from yieldhunter.sources.era.constants import (
     SEARCH_API_PATH,
     TAB_ID,
 )
-from yieldhunter.sources.http import ACCEPT_LANGUAGE, HTML_HEADERS
+from yieldhunter.sources.http import ACCEPT_LANGUAGE, HTML_HEADERS, request_with_retry
 
 logger = logging.getLogger(__name__)
 
@@ -31,7 +31,16 @@ _TAB_ID_RE = re.compile(r'data-tabid="(\d+)"')
 
 def _get_token(session, search_url: str) -> Optional[tuple[str, str, str]]:
     """Fetch search HTML page and extract ``(csrf_token, module_id, tab_id)``."""
-    resp = session.get(search_url, headers=HTML_HEADERS)
+    resp = request_with_retry(
+        session,
+        "GET",
+        search_url,
+        headers=HTML_HEADERS,
+        sleep_fn=time.sleep,
+        label="ERA/token",
+    )
+    if resp is None:
+        return None
     if resp.status_code != 200:
         logger.error("Token page %s returned status %d", search_url, resp.status_code)
         return None
@@ -107,13 +116,30 @@ def fetch_with_context(
             "page": page,
             "order": 3,
         }
-        resp = session.post(BASE_URL + SEARCH_API_PATH, json=body, headers=headers)
+        resp = request_with_retry(
+            session,
+            "POST",
+            BASE_URL + SEARCH_API_PATH,
+            json=body,
+            headers=headers,
+            sleep_fn=time.sleep,
+            label=f"ERA/{city}/p{page}",
+        )
+        if resp is None:
+            logger.error("[ERA/%s] Page %d failed after retries", city, page)
+            complete = False
+            break
         if resp.status_code != 200:
             logger.error("[ERA/%s] Page %d returned status %d", city, page, resp.status_code)
             complete = False
             break
 
-        data = resp.json()
+        try:
+            data = resp.json()
+        except ValueError as exc:
+            logger.error("[ERA/%s] Page %d returned invalid JSON: %s", city, page, exc)
+            complete = False
+            break
         total_pages = data.get("TotalPages", 0)
         property_list = data.get("PropertyList", [])
 
@@ -145,7 +171,9 @@ def fetch(city: str, city_config: dict, business_type_id: int, max_price: Option
 
 
 def _fetch_single_detail(session, token: str, reference: str, referer: str) -> Optional[str]:
-    resp = session.get(
+    resp = request_with_retry(
+        session,
+        "GET",
         BASE_URL + DETAIL_API_PATH,
         params={"reference": reference},
         headers={
@@ -156,10 +184,16 @@ def _fetch_single_detail(session, token: str, reference: str, referer: str) -> O
             "Referer": referer,
             "Accept-Language": ACCEPT_LANGUAGE,
         },
+        sleep_fn=time.sleep,
+        label=f"ERA/detail/{reference}",
     )
-    if resp.status_code == 200:
+    if resp is None or resp.status_code != 200:
+        return None
+    try:
         return resp.json().get("Description")
-    return None
+    except ValueError:
+        logger.warning("[ERA] Invalid JSON for detail reference %s", reference)
+        return None
 
 
 def fetch_details(

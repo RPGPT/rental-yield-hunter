@@ -1,6 +1,9 @@
 # Scrapers
 
-Three sources, each with buy + rent variants. All HTTP goes through `curl_cffi.requests.Session(impersonate="chrome")`.
+Three sources, each with buy + rent variants. All HTTP goes through `curl_cffi.requests.Session(impersonate="chrome")`
+wrapped by `yieldhunter/sources/http.py:request_with_retry` (45s timeout, backoff retries on transient `CurlError`
+timeouts/connection resets, `429`, and `5xx`; exhausted retries degrade cleanly to `complete = False` without crashing
+or deactivating existing listings).
 
 | | Imovirtual | ERA | Casa Sapo |
 |---|---|---|---|

@@ -17,7 +17,7 @@ from yieldhunter.sources.casasapo.constants import (
     PORTO_DISTRICT_CODE,
 )
 from yieldhunter.sources.casasapo.parser import extract_cards, parse_price
-from yieldhunter.sources.http import HTML_HEADERS
+from yieldhunter.sources.http import HTML_HEADERS, request_with_retry
 
 logger = logging.getLogger(__name__)
 
@@ -34,16 +34,15 @@ def build_search_url(city: str, listing_type: str = "buy", page: int = 1, city_s
 
 
 def _get_page_with_retry(session, url: str):
-    resp = session.get(url, headers=HTML_HEADERS)
-    if resp.status_code != 429:
-        return resp
-    for wait_s in CASASAPO_RETRY_BACKOFFS:
-        logger.warning("[CasaSapo] 429 rate-limit on %s — backing off %.0fs", url, wait_s)
-        time.sleep(wait_s)
-        resp = session.get(url, headers=HTML_HEADERS)
-        if resp.status_code != 429:
-            return resp
-    return resp
+    return request_with_retry(
+        session,
+        "GET",
+        url,
+        headers=HTML_HEADERS,
+        retry_backoffs=CASASAPO_RETRY_BACKOFFS,
+        sleep_fn=time.sleep,
+        label="CasaSapo",
+    )
 
 
 def _has_next_page(html: str, next_page: int) -> bool:
@@ -68,6 +67,10 @@ def fetch_with_context(
     while True:
         url = build_search_url(city, listing_type=listing_type, page=page, city_slugs=city_slugs)
         resp = _get_page_with_retry(session, url)
+        if resp is None:
+            logger.error("[CasaSapo/%s] Page %d failed after retries", city, page)
+            complete = False
+            break
         if resp.status_code != 200:
             logger.error("[CasaSapo/%s] Page %d returned status %d", city, page, resp.status_code)
             complete = False

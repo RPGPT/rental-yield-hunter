@@ -13,7 +13,7 @@ from curl_cffi import requests as curl_requests
 
 from yieldhunter.analysis.rented import is_lifetime_rent, is_rented
 from yieldhunter.config import MAX_PRICE, REQUEST_DELAY
-from yieldhunter.sources.http import ACCEPT_LANGUAGE, HTML_HEADERS
+from yieldhunter.sources.http import ACCEPT_LANGUAGE, HTML_HEADERS, request_with_retry
 from yieldhunter.sources.imovirtual.constants import BASE_URL, BUY_CITY_PATHS
 
 logger = logging.getLogger(__name__)
@@ -59,7 +59,16 @@ def _nextjs_json_headers(referer: str) -> dict[str, str]:
 
 
 def _get_build_id(session, search_url: str) -> Optional[str]:
-    resp = session.get(search_url, headers=HTML_HEADERS)
+    resp = request_with_retry(
+        session,
+        "GET",
+        search_url,
+        headers=HTML_HEADERS,
+        sleep_fn=time.sleep,
+        label="Imovirtual/buildId",
+    )
+    if resp is None:
+        return None
     if resp.status_code != 200:
         logger.error("HTML page returned status %d", resp.status_code)
         return None
@@ -76,25 +85,49 @@ def _get_build_id(session, search_url: str) -> Optional[str]:
 
 def _fetch_page(session, build_id: str, api_path: str, search_url: str, page: int) -> Optional[dict]:
     url = f"{BASE_URL}_next/data/{build_id}/{api_path}?page={page}&{SORT_PARAMS}"
-    resp = session.get(url, headers=_nextjs_json_headers(search_url))
+    resp = request_with_retry(
+        session,
+        "GET",
+        url,
+        headers=_nextjs_json_headers(search_url),
+        sleep_fn=time.sleep,
+        label=f"Imovirtual/p{page}",
+    )
+    if resp is None:
+        return None
     if resp.status_code != 200:
         logger.error("Page %d returned status %d", page, resp.status_code)
         return None
-    return resp.json().get("pageProps", {}).get("data", {}).get("searchAds")
+    try:
+        return resp.json().get("pageProps", {}).get("data", {}).get("searchAds")
+    except ValueError as exc:
+        logger.error("Page %d returned invalid JSON: %s", page, exc)
+        return None
 
 
 def _fetch_detail(session, url: str, build_id: str) -> Optional[dict]:
     """Return ``{"description": ..., "full_description": ...}`` for one listing URL, or ``None``."""
     path = url.replace(BASE_URL, "").lstrip("/")
     api_url = f"{BASE_URL}_next/data/{build_id}/{path}.json"
-    resp = session.get(api_url, headers=_nextjs_json_headers(url))
-    if resp.status_code == 200:
+    resp = request_with_retry(
+        session,
+        "GET",
+        api_url,
+        headers=_nextjs_json_headers(url),
+        sleep_fn=time.sleep,
+        label="Imovirtual/detail",
+    )
+    if resp is None or resp.status_code != 200:
+        return None
+    try:
         ad = resp.json().get("pageProps", {}).get("ad", {})
-        return {
-            "description": ad.get("description"),
-            "full_description": ad.get("fullDescription"),
-        }
-    return None
+    except ValueError:
+        logger.warning("Invalid JSON for detail URL %s", url)
+        return None
+    return {
+        "description": ad.get("description"),
+        "full_description": ad.get("fullDescription"),
+    }
 
 
 def fetch_with_context(
