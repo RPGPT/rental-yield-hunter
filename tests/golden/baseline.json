@@ -2,7 +2,7 @@
   "contract_stats": {
     "city": "all",
     "extracted": 3,
-    "processed": 29,
+    "processed": 20,
     "type": "contracts",
     "with_expiry": 0,
     "with_rent": 3
@@ -2163,7 +2163,7 @@
         "has_inactive_since": false,
         "id": "18966484",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Rua Fornelo, Penafiel, Penafiel",
         "neighborhood": "Penafiel",
@@ -8917,7 +8917,7 @@
         "has_inactive_since": false,
         "id": "19211843",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Vereda da Mata de Calheiros, Moreira, Maia",
         "neighborhood": "Moreira",
@@ -10061,7 +10061,7 @@
         "has_inactive_since": false,
         "id": "19223886",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Rua Dom Afonso Henriques - Areosa, Pedrouços, Maia",
         "neighborhood": "Pedrouços",
@@ -11513,7 +11513,7 @@
         "has_inactive_since": false,
         "id": "19250048",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Maia, Pedrouços, Maia",
         "neighborhood": "Pedrouços",
@@ -12745,7 +12745,7 @@
         "has_inactive_since": false,
         "id": "19269496",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Largo Conde Ferreira, Pedrouços, Maia",
         "neighborhood": "Pedrouços",
@@ -14901,7 +14901,7 @@
         "has_inactive_since": false,
         "id": "19288719",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Rua Gonçalo Mendes da Maia - Pedrouços, Pedrouços, Maia",
         "neighborhood": "Pedrouços",
@@ -19389,7 +19389,7 @@
         "has_inactive_since": false,
         "id": "19346225",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Maia, Cidade da Maia, Maia",
         "neighborhood": "Cidade da Maia",
@@ -21259,7 +21259,7 @@
         "has_inactive_since": false,
         "id": "19361619",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Maia, Pedrouços, Maia",
         "neighborhood": "Pedrouços",
@@ -23723,7 +23723,7 @@
         "has_inactive_since": false,
         "id": "era-372260180",
         "is_deleted": false,
-        "is_rented": true,
+        "is_rented": false,
         "lifetime_rent": false,
         "location": "Ermesinde, Porto",
         "neighborhood": "Ermesinde",
@@ -28362,7 +28362,7 @@
         "listing_id": "16711552",
         "match_level": "city",
         "rental_yield": 0.0541,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 12.23,
@@ -28659,16 +28659,16 @@
         "listing_id": "18751065",
         "match_level": "city",
         "rental_yield": 0.0489,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 6.48,
-        "confidence": "low",
-        "estimated_rent": 810,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "18756170",
-        "match_level": "city_broad",
-        "rental_yield": 0.0432,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -28707,13 +28707,13 @@
         "sample_count": 10
       },
       {
-        "avg_rent_per_m2": 5.02,
-        "confidence": "low",
-        "estimated_rent": 904,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "18817647",
-        "match_level": "city_broad",
-        "rental_yield": 0.031,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 14.6,
@@ -28740,7 +28740,7 @@
         "listing_id": "18823333",
         "match_level": "city",
         "rental_yield": 0.0457,
-        "sample_count": 7
+        "sample_count": 5
       },
       {
         "avg_rent_per_m2": 9.97,
@@ -28824,13 +28824,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 17.74,
+        "avg_rent_per_m2": 18.33,
         "confidence": "medium",
-        "estimated_rent": 1029,
+        "estimated_rent": 1063,
         "listing_id": "18881169",
         "match_level": "city",
-        "rental_yield": 0.0574,
-        "sample_count": 28
+        "rental_yield": 0.0593,
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 10.54,
@@ -28941,13 +28941,13 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 9.57,
-        "confidence": "low",
-        "estimated_rent": 775,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "18915799",
-        "match_level": "city_broad",
-        "rental_yield": 0.0477,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 9.77,
@@ -28977,13 +28977,13 @@
         "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 4.87,
-        "confidence": "low",
-        "estimated_rent": 916,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "18921620",
-        "match_level": "city_broad",
-        "rental_yield": 0.0367,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 15.1,
@@ -29388,7 +29388,7 @@
         "listing_id": "19011226",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0397,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 12.68,
@@ -29460,7 +29460,7 @@
         "listing_id": "19016482",
         "match_level": "neighborhood",
         "rental_yield": 0.0486,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 18.55,
@@ -29469,7 +29469,7 @@
         "listing_id": "19016505",
         "match_level": "neighborhood",
         "rental_yield": 0.0453,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 10.59,
@@ -29505,7 +29505,7 @@
         "listing_id": "19025814",
         "match_level": "neighborhood",
         "rental_yield": 0.0384,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 11.29,
@@ -29676,7 +29676,7 @@
         "listing_id": "19047518",
         "match_level": "neighborhood",
         "rental_yield": 0.0632,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 12.47,
@@ -29703,7 +29703,7 @@
         "listing_id": "19051084",
         "match_level": "city",
         "rental_yield": 0.05,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 13.88,
@@ -29796,13 +29796,13 @@
         "sample_count": 3
       },
       {
-        "avg_rent_per_m2": 10.6,
-        "confidence": "low",
-        "estimated_rent": 742,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19061922",
-        "match_level": "city_broad",
-        "rental_yield": 0.0495,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 13.34,
@@ -29895,13 +29895,13 @@
         "sample_count": 5
       },
       {
-        "avg_rent_per_m2": 8.75,
-        "confidence": "low",
-        "estimated_rent": 1059,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19077710",
-        "match_level": "city_broad",
-        "rental_yield": 0.0379,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -29931,13 +29931,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 8.96,
-        "confidence": "low",
-        "estimated_rent": 1048,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19080552",
-        "match_level": "city_broad",
-        "rental_yield": 0.0327,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -30072,7 +30072,7 @@
         "listing_id": "19085315",
         "match_level": "city",
         "rental_yield": 0.0584,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 13.23,
@@ -30099,7 +30099,7 @@
         "listing_id": "19087258",
         "match_level": "city",
         "rental_yield": 0.0576,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 12.81,
@@ -30153,7 +30153,7 @@
         "listing_id": "19092703",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0427,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 10.04,
@@ -30189,34 +30189,34 @@
         "listing_id": "19093748",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0426,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 7.53,
-        "confidence": "low",
-        "estimated_rent": 859,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19093899",
-        "match_level": "city_broad",
-        "rental_yield": 0.0421,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 8.56,
-        "confidence": "low",
-        "estimated_rent": 813,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19093935",
-        "match_level": "city_broad",
-        "rental_yield": 0.0398,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 7.53,
-        "confidence": "low",
-        "estimated_rent": 859,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19093937",
-        "match_level": "city_broad",
-        "rental_yield": 0.0421,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -30234,7 +30234,7 @@
         "listing_id": "19097859",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0498,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 12.44,
@@ -30252,7 +30252,7 @@
         "listing_id": "19098123",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0421,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 14.74,
@@ -30261,25 +30261,25 @@
         "listing_id": "19099953",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0415,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 9.01,
-        "confidence": "low",
-        "estimated_rent": 1046,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19100951",
-        "match_level": "city_broad",
-        "rental_yield": 0.0383,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 9.66,
-        "confidence": "medium",
-        "estimated_rent": 1015,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19100956",
-        "match_level": "city",
-        "rental_yield": 0.041,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -30300,13 +30300,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 9.93,
-        "confidence": "low",
-        "estimated_rent": 1003,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19101029",
-        "match_level": "city_broad",
-        "rental_yield": 0.0421,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 17.53,
@@ -30315,7 +30315,7 @@
         "listing_id": "19102368",
         "match_level": "city",
         "rental_yield": 0.0468,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 11.03,
@@ -30360,7 +30360,7 @@
         "listing_id": "19104714",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0403,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 13.17,
@@ -30396,7 +30396,7 @@
         "listing_id": "19107045",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0397,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": null,
@@ -30423,7 +30423,7 @@
         "listing_id": "19112633",
         "match_level": "city",
         "rental_yield": 0.0451,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 22.55,
@@ -30432,7 +30432,7 @@
         "listing_id": "19113426",
         "match_level": "neighborhood",
         "rental_yield": 0.0501,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 12.78,
@@ -30486,7 +30486,7 @@
         "listing_id": "19116159",
         "match_level": "city",
         "rental_yield": 0.046,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 10.19,
@@ -30594,7 +30594,7 @@
         "listing_id": "19123996",
         "match_level": "city",
         "rental_yield": 0.0534,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 17.13,
@@ -30624,13 +30624,13 @@
         "sample_count": 23
       },
       {
-        "avg_rent_per_m2": 7.98,
-        "confidence": "medium",
-        "estimated_rent": 838,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19126540",
-        "match_level": "city",
-        "rental_yield": 0.0428,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 13.26,
@@ -30783,7 +30783,7 @@
         "listing_id": "19137282",
         "match_level": "city",
         "rental_yield": 0.0543,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 16.93,
@@ -30792,7 +30792,7 @@
         "listing_id": "19138755",
         "match_level": "city",
         "rental_yield": 0.0485,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 14.82,
@@ -30837,7 +30837,7 @@
         "listing_id": "19141332",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0616,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 20.72,
@@ -31218,13 +31218,13 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 11.41,
-        "confidence": "low",
-        "estimated_rent": 719,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19170247",
-        "match_level": "city_broad",
-        "rental_yield": 0.0352,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 13.52,
@@ -31263,13 +31263,13 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19174716",
         "match_level": "neighborhood",
-        "rental_yield": 0.0408,
-        "sample_count": 12
+        "rental_yield": 0.0409,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": null,
@@ -31287,7 +31287,7 @@
         "listing_id": "19175562",
         "match_level": "city",
         "rental_yield": 0.0492,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 10.25,
@@ -31566,7 +31566,7 @@
         "listing_id": "19183787",
         "match_level": "city",
         "rental_yield": 0.047,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 11.23,
@@ -31611,7 +31611,7 @@
         "listing_id": "19187075",
         "match_level": "city",
         "rental_yield": 0.047,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": null,
@@ -31674,7 +31674,7 @@
         "listing_id": "19192556",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.054,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 8.11,
@@ -31785,13 +31785,13 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 20.47,
+        "avg_rent_per_m2": 20.0,
         "confidence": "medium",
-        "estimated_rent": 819,
+        "estimated_rent": 800,
         "listing_id": "19202265",
         "match_level": "city",
-        "rental_yield": 0.0855,
-        "sample_count": 7
+        "rental_yield": 0.0835,
+        "sample_count": 5
       },
       {
         "avg_rent_per_m2": 17.5,
@@ -32172,13 +32172,13 @@
         "sample_count": 3
       },
       {
-        "avg_rent_per_m2": 12.84,
-        "confidence": "low",
-        "estimated_rent": 899,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19215419",
-        "match_level": "city_broad",
-        "rental_yield": 0.0433,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 13.46,
@@ -32340,7 +32340,7 @@
         "listing_id": "19218483",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0427,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 11.02,
@@ -32595,13 +32595,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 12.59,
-        "confidence": "low",
-        "estimated_rent": 906,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19233941",
-        "match_level": "city_broad",
-        "rental_yield": 0.0364,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 21.96,
@@ -32640,13 +32640,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 21.62,
+        "avg_rent_per_m2": 21.12,
         "confidence": "medium",
-        "estimated_rent": 800,
+        "estimated_rent": 782,
         "listing_id": "19236349",
         "match_level": "city",
-        "rental_yield": 0.0457,
-        "sample_count": 7
+        "rental_yield": 0.0447,
+        "sample_count": 5
       },
       {
         "avg_rent_per_m2": 11.28,
@@ -32838,13 +32838,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 12.46,
-        "confidence": "low",
-        "estimated_rent": 910,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19243474",
-        "match_level": "city_broad",
-        "rental_yield": 0.0458,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 10.04,
@@ -32880,16 +32880,16 @@
         "listing_id": "19245146",
         "match_level": "city",
         "rental_yield": 0.0611,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 9.41,
-        "confidence": "low",
-        "estimated_rent": 1026,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19246239",
-        "match_level": "city_broad",
-        "rental_yield": 0.0474,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 10.62,
@@ -32988,7 +32988,7 @@
         "listing_id": "19250130",
         "match_level": "neighborhood",
         "rental_yield": 0.0381,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 13.52,
@@ -33009,13 +33009,13 @@
         "sample_count": 23
       },
       {
-        "avg_rent_per_m2": 10.39,
-        "confidence": "low",
-        "estimated_rent": 748,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19253030",
-        "match_level": "city_broad",
-        "rental_yield": 0.0485,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 15.76,
@@ -33024,7 +33024,7 @@
         "listing_id": "19253685",
         "match_level": "city",
         "rental_yield": 0.0514,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 15.76,
@@ -33033,7 +33033,7 @@
         "listing_id": "19253699",
         "match_level": "city",
         "rental_yield": 0.0504,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 15.76,
@@ -33042,7 +33042,7 @@
         "listing_id": "19253707",
         "match_level": "city",
         "rental_yield": 0.0495,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": null,
@@ -33171,13 +33171,13 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 8.37,
-        "confidence": "low",
-        "estimated_rent": 1079,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19256799",
-        "match_level": "city_broad",
-        "rental_yield": 0.0446,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 10.7,
@@ -33234,22 +33234,22 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 8.62,
-        "confidence": "low",
-        "estimated_rent": 811,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19259056",
-        "match_level": "city_broad",
-        "rental_yield": 0.0475,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 8.62,
-        "confidence": "low",
-        "estimated_rent": 811,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19259057",
-        "match_level": "city_broad",
-        "rental_yield": 0.0475,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -33315,13 +33315,13 @@
         "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 18.18,
+        "avg_rent_per_m2": 18.79,
         "confidence": "medium",
-        "estimated_rent": 1018,
+        "estimated_rent": 1052,
         "listing_id": "19262585",
         "match_level": "city",
-        "rental_yield": 0.0543,
-        "sample_count": 28
+        "rental_yield": 0.0561,
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 14.01,
@@ -33681,7 +33681,7 @@
         "listing_id": "19272540",
         "match_level": "city",
         "rental_yield": 0.0531,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 9.84,
@@ -33729,13 +33729,13 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 20.09,
+        "avg_rent_per_m2": 21.65,
         "confidence": "high",
-        "estimated_rent": 1065,
+        "estimated_rent": 1148,
         "listing_id": "19273353",
         "match_level": "neighborhood",
-        "rental_yield": 0.0465,
-        "sample_count": 12
+        "rental_yield": 0.0501,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 11.79,
@@ -33756,13 +33756,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 10.0,
-        "confidence": "low",
-        "estimated_rent": 1000,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19274820",
-        "match_level": "city_broad",
-        "rental_yield": 0.0571,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 13.09,
@@ -33828,13 +33828,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 12.35,
-        "confidence": "low",
-        "estimated_rent": 914,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19277421",
-        "match_level": "city_broad",
-        "rental_yield": 0.0422,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 13.63,
@@ -33864,13 +33864,13 @@
         "sample_count": 5
       },
       {
-        "avg_rent_per_m2": 8.82,
-        "confidence": "low",
-        "estimated_rent": 803,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19278858",
-        "match_level": "city_broad",
-        "rental_yield": 0.0386,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 12.3,
@@ -33918,13 +33918,13 @@
         "sample_count": 3
       },
       {
-        "avg_rent_per_m2": 8.62,
-        "confidence": "low",
-        "estimated_rent": 811,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19280560",
-        "match_level": "city_broad",
-        "rental_yield": 0.0391,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -33936,22 +33936,22 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 8.62,
-        "confidence": "low",
-        "estimated_rent": 811,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19280562",
-        "match_level": "city_broad",
-        "rental_yield": 0.0367,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 8.82,
-        "confidence": "low",
-        "estimated_rent": 803,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19280565",
-        "match_level": "city_broad",
-        "rental_yield": 0.0387,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -33972,13 +33972,13 @@
         "sample_count": 3
       },
       {
-        "avg_rent_per_m2": 8.82,
-        "confidence": "low",
-        "estimated_rent": 803,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19280577",
-        "match_level": "city_broad",
-        "rental_yield": 0.0371,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -33996,7 +33996,7 @@
         "listing_id": "19280707",
         "match_level": "neighborhood",
         "rental_yield": 0.0412,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 11.52,
@@ -34098,13 +34098,13 @@
         "sample_count": 5
       },
       {
-        "avg_rent_per_m2": 8.62,
-        "confidence": "low",
-        "estimated_rent": 811,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19282447",
-        "match_level": "city_broad",
-        "rental_yield": 0.0382,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 12.48,
@@ -34566,13 +34566,13 @@
         "sample_count": 23
       },
       {
-        "avg_rent_per_m2": 8.2,
-        "confidence": "low",
-        "estimated_rent": 828,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19297609",
-        "match_level": "city_broad",
-        "rental_yield": 0.0414,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 11.59,
@@ -34620,13 +34620,13 @@
         "sample_count": 23
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19298598",
         "match_level": "neighborhood",
-        "rental_yield": 0.0408,
-        "sample_count": 12
+        "rental_yield": 0.0409,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 9.97,
@@ -34725,7 +34725,7 @@
         "listing_id": "19302215",
         "match_level": "city",
         "rental_yield": 0.0466,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": null,
@@ -34755,13 +34755,13 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 7.93,
-        "confidence": "low",
-        "estimated_rent": 840,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19303834",
-        "match_level": "city_broad",
-        "rental_yield": 0.038,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 13.17,
@@ -34797,16 +34797,16 @@
         "listing_id": "19304814",
         "match_level": "city",
         "rental_yield": 0.0609,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 9.93,
-        "confidence": "low",
-        "estimated_rent": 1003,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19304897",
-        "match_level": "city_broad",
-        "rental_yield": 0.0473,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 10.04,
@@ -34908,13 +34908,13 @@
         "sample_count": 23
       },
       {
-        "avg_rent_per_m2": 12.12,
-        "confidence": "low",
-        "estimated_rent": 921,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19307082",
-        "match_level": "city_broad",
-        "rental_yield": 0.047,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 10.32,
@@ -34932,7 +34932,7 @@
         "listing_id": "19307370",
         "match_level": "city",
         "rental_yield": 0.0592,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": null,
@@ -35166,7 +35166,7 @@
         "listing_id": "19313856",
         "match_level": "city",
         "rental_yield": 0.0464,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 12.39,
@@ -35274,7 +35274,7 @@
         "listing_id": "19315669",
         "match_level": "city",
         "rental_yield": 0.0515,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": null,
@@ -35319,7 +35319,7 @@
         "listing_id": "19317446",
         "match_level": "city",
         "rental_yield": 0.0515,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 15.23,
@@ -35394,58 +35394,58 @@
         "sample_count": 8
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19319955",
         "match_level": "neighborhood",
-        "rental_yield": 0.0402,
-        "sample_count": 12
+        "rental_yield": 0.0403,
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19319956",
         "match_level": "neighborhood",
-        "rental_yield": 0.0408,
-        "sample_count": 12
+        "rental_yield": 0.0409,
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19319960",
         "match_level": "neighborhood",
-        "rental_yield": 0.0402,
-        "sample_count": 12
+        "rental_yield": 0.0403,
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19319962",
         "match_level": "neighborhood",
         "rental_yield": 0.0397,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19319964",
         "match_level": "neighborhood",
         "rental_yield": 0.0386,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19319966",
         "match_level": "neighborhood",
-        "rental_yield": 0.038,
-        "sample_count": 12
+        "rental_yield": 0.0381,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 9.69,
@@ -35481,7 +35481,7 @@
         "listing_id": "19320148",
         "match_level": "city",
         "rental_yield": 0.0518,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 8.78,
@@ -35502,13 +35502,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 9.66,
-        "confidence": "medium",
-        "estimated_rent": 1015,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19320774",
-        "match_level": "city",
-        "rental_yield": 0.0549,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 11.15,
@@ -35643,7 +35643,7 @@
         "listing_id": "19326284",
         "match_level": "city",
         "rental_yield": 0.0652,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 14.25,
@@ -35727,13 +35727,13 @@
         "sample_count": 6
       },
       {
-        "avg_rent_per_m2": 9.66,
-        "confidence": "medium",
-        "estimated_rent": 1015,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19327961",
-        "match_level": "city",
-        "rental_yield": 0.0525,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 11.66,
@@ -35751,16 +35751,16 @@
         "listing_id": "19328304",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0477,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 7.53,
-        "confidence": "low",
-        "estimated_rent": 859,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19328315",
-        "match_level": "city_broad",
-        "rental_yield": 0.0448,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 9.25,
@@ -35772,13 +35772,13 @@
         "sample_count": 6
       },
       {
-        "avg_rent_per_m2": 6.31,
-        "confidence": "low",
-        "estimated_rent": 820,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19331186",
-        "match_level": "city_broad",
-        "rental_yield": 0.0492,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 17.13,
@@ -35841,16 +35841,16 @@
         "listing_id": "19331855",
         "match_level": "city",
         "rental_yield": 0.0606,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 14.64,
-        "confidence": "low",
-        "estimated_rent": 849,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19331864",
-        "match_level": "city_broad",
-        "rental_yield": 0.0408,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 9.99,
@@ -35877,7 +35877,7 @@
         "listing_id": "19332398",
         "match_level": "neighborhood_broad",
         "rental_yield": 0.0419,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 11.96,
@@ -35952,13 +35952,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 9.1,
-        "confidence": "low",
-        "estimated_rent": 792,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19334671",
-        "match_level": "city_broad",
-        "rental_yield": 0.0487,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 12.23,
@@ -36003,7 +36003,7 @@
         "listing_id": "19338752",
         "match_level": "city",
         "rental_yield": 0.0516,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": null,
@@ -36033,13 +36033,13 @@
         "sample_count": 23
       },
       {
-        "avg_rent_per_m2": 20.09,
+        "avg_rent_per_m2": 21.65,
         "confidence": "high",
-        "estimated_rent": 1065,
+        "estimated_rent": 1148,
         "listing_id": "19340025",
         "match_level": "neighborhood",
-        "rental_yield": 0.0448,
-        "sample_count": 12
+        "rental_yield": 0.0483,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 10.49,
@@ -36123,13 +36123,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 17.74,
+        "avg_rent_per_m2": 18.33,
         "confidence": "medium",
-        "estimated_rent": 1029,
+        "estimated_rent": 1063,
         "listing_id": "19344621",
         "match_level": "city",
-        "rental_yield": 0.0525,
-        "sample_count": 28
+        "rental_yield": 0.0543,
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 12.92,
@@ -36183,16 +36183,16 @@
         "listing_id": "19346224",
         "match_level": "neighborhood",
         "rental_yield": 0.0483,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
-        "avg_rent_per_m2": 20.09,
+        "avg_rent_per_m2": 21.65,
         "confidence": "high",
-        "estimated_rent": 1065,
+        "estimated_rent": 1148,
         "listing_id": "19346225",
         "match_level": "neighborhood",
-        "rental_yield": 0.0544,
-        "sample_count": 12
+        "rental_yield": 0.0586,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 11.37,
@@ -36402,13 +36402,13 @@
         "sample_count": 6
       },
       {
-        "avg_rent_per_m2": 16.29,
+        "avg_rent_per_m2": 16.31,
         "confidence": "high",
-        "estimated_rent": 1157,
+        "estimated_rent": 1158,
         "listing_id": "19350366",
         "match_level": "neighborhood",
-        "rental_yield": 0.0555,
-        "sample_count": 12
+        "rental_yield": 0.0556,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 10.88,
@@ -36429,13 +36429,13 @@
         "sample_count": 10
       },
       {
-        "avg_rent_per_m2": 10.68,
-        "confidence": "low",
-        "estimated_rent": 972,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19350730",
-        "match_level": "city_broad",
-        "rental_yield": 0.0507,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -36465,13 +36465,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 8.46,
-        "confidence": "low",
-        "estimated_rent": 1074,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19352174",
-        "match_level": "city_broad",
-        "rental_yield": 0.0394,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 11.29,
@@ -36534,7 +36534,7 @@
         "listing_id": "19352738",
         "match_level": "city",
         "rental_yield": 0.0541,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 12.23,
@@ -36744,13 +36744,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 19.0,
+        "avg_rent_per_m2": 19.02,
         "confidence": "high",
-        "estimated_rent": 1083,
+        "estimated_rent": 1084,
         "listing_id": "19357621",
         "match_level": "neighborhood",
-        "rental_yield": 0.049,
-        "sample_count": 12
+        "rental_yield": 0.0491,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 11.94,
@@ -36807,22 +36807,22 @@
         "sample_count": 3
       },
       {
-        "avg_rent_per_m2": 11.05,
-        "confidence": "low",
-        "estimated_rent": 729,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19358966",
-        "match_level": "city_broad",
-        "rental_yield": 0.0377,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.05,
-        "confidence": "low",
-        "estimated_rent": 729,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19358993",
-        "match_level": "city_broad",
-        "rental_yield": 0.0376,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -36852,22 +36852,22 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 10.82,
-        "confidence": "low",
-        "estimated_rent": 736,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19358997",
-        "match_level": "city_broad",
-        "rental_yield": 0.0363,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.05,
-        "confidence": "low",
-        "estimated_rent": 729,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19358998",
-        "match_level": "city_broad",
-        "rental_yield": 0.0374,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -36879,13 +36879,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 10.82,
-        "confidence": "low",
-        "estimated_rent": 736,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19359000",
-        "match_level": "city_broad",
-        "rental_yield": 0.0365,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 14.28,
@@ -36903,7 +36903,7 @@
         "listing_id": "19359632",
         "match_level": "city",
         "rental_yield": 0.0564,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 13.74,
@@ -36948,7 +36948,7 @@
         "listing_id": "19361609",
         "match_level": "city",
         "rental_yield": 0.0592,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 20.1,
@@ -36960,13 +36960,13 @@
         "sample_count": 10
       },
       {
-        "avg_rent_per_m2": 12.46,
-        "confidence": "low",
-        "estimated_rent": 910,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19361759",
-        "match_level": "city_broad",
-        "rental_yield": 0.042,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 12.58,
@@ -37020,7 +37020,7 @@
         "listing_id": "19362211",
         "match_level": "city",
         "rental_yield": 0.0515,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 18.74,
@@ -37056,7 +37056,7 @@
         "listing_id": "19362560",
         "match_level": "neighborhood",
         "rental_yield": 0.0346,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": null,
@@ -37092,7 +37092,7 @@
         "listing_id": "19363073",
         "match_level": "neighborhood",
         "rental_yield": 0.0419,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 14.85,
@@ -37119,7 +37119,7 @@
         "listing_id": "19363262",
         "match_level": "neighborhood",
         "rental_yield": 0.0419,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 14.85,
@@ -37236,7 +37236,7 @@
         "listing_id": "19364889",
         "match_level": "neighborhood",
         "rental_yield": 0.1225,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 13.53,
@@ -37257,13 +37257,13 @@
         "sample_count": 3
       },
       {
-        "avg_rent_per_m2": 13.1,
-        "confidence": "low",
-        "estimated_rent": 891,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "19365379",
-        "match_level": "city_broad",
-        "rental_yield": 0.0402,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 10.26,
@@ -37320,13 +37320,13 @@
         "sample_count": 23
       },
       {
-        "avg_rent_per_m2": 20.36,
+        "avg_rent_per_m2": 21.94,
         "confidence": "high",
-        "estimated_rent": 1059,
+        "estimated_rent": 1141,
         "listing_id": "19367309",
         "match_level": "neighborhood",
-        "rental_yield": 0.0578,
-        "sample_count": 12
+        "rental_yield": 0.0622,
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 12.2,
@@ -37353,7 +37353,7 @@
         "listing_id": "19367726",
         "match_level": "neighborhood",
         "rental_yield": 0.0596,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 16.4,
@@ -37362,7 +37362,7 @@
         "listing_id": "19367896",
         "match_level": "city",
         "rental_yield": 0.0541,
-        "sample_count": 28
+        "sample_count": 27
       },
       {
         "avg_rent_per_m2": 11.3,
@@ -37389,7 +37389,7 @@
         "listing_id": "9000062349",
         "match_level": "neighborhood",
         "rental_yield": 0.1225,
-        "sample_count": 12
+        "sample_count": 11
       },
       {
         "avg_rent_per_m2": 15.23,
@@ -37500,22 +37500,22 @@
         "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 10.0,
-        "confidence": "low",
-        "estimated_rent": 1000,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-049260137",
-        "match_level": "city_broad",
-        "rental_yield": 0.0429,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 10.07,
-        "confidence": "low",
-        "estimated_rent": 997,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-049260138",
-        "match_level": "city_broad",
-        "rental_yield": 0.042,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 10.78,
@@ -37662,13 +37662,13 @@
         "sample_count": 27
       },
       {
-        "avg_rent_per_m2": 9.73,
-        "confidence": "low",
-        "estimated_rent": 1012,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218240073",
-        "match_level": "city_broad",
-        "rental_yield": 0.0438,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37707,40 +37707,40 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.02,
-        "confidence": "low",
-        "estimated_rent": 959,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218250065",
-        "match_level": "city_broad",
-        "rental_yield": 0.0376,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.3,
-        "confidence": "low",
-        "estimated_rent": 949,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218250066",
-        "match_level": "city_broad",
-        "rental_yield": 0.0372,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.3,
-        "confidence": "low",
-        "estimated_rent": 949,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218250067",
-        "match_level": "city_broad",
-        "rental_yield": 0.0372,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.59,
-        "confidence": "low",
-        "estimated_rent": 939,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218250069",
-        "match_level": "city_broad",
-        "rental_yield": 0.0379,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37761,13 +37761,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.02,
-        "confidence": "low",
-        "estimated_rent": 959,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218250073",
-        "match_level": "city_broad",
-        "rental_yield": 0.0401,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37779,13 +37779,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.02,
-        "confidence": "low",
-        "estimated_rent": 959,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260007",
-        "match_level": "city_broad",
-        "rental_yield": 0.0368,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37797,13 +37797,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.59,
-        "confidence": "low",
-        "estimated_rent": 939,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260012",
-        "match_level": "city_broad",
-        "rental_yield": 0.0381,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37815,13 +37815,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.59,
-        "confidence": "low",
-        "estimated_rent": 939,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260024",
-        "match_level": "city_broad",
-        "rental_yield": 0.0394,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37833,13 +37833,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.02,
-        "confidence": "low",
-        "estimated_rent": 959,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260029",
-        "match_level": "city_broad",
-        "rental_yield": 0.0368,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37851,13 +37851,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 11.3,
-        "confidence": "low",
-        "estimated_rent": 949,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260039",
-        "match_level": "city_broad",
-        "rental_yield": 0.0383,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": 14.2,
@@ -37869,31 +37869,31 @@
         "sample_count": 3
       },
       {
-        "avg_rent_per_m2": 9.6,
-        "confidence": "low",
-        "estimated_rent": 1018,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260070",
-        "match_level": "city_broad",
-        "rental_yield": 0.0444,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 9.6,
-        "confidence": "low",
-        "estimated_rent": 1018,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260071",
-        "match_level": "city_broad",
-        "rental_yield": 0.0444,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 7.77,
-        "confidence": "low",
-        "estimated_rent": 847,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-218260086",
-        "match_level": "city_broad",
-        "rental_yield": 0.0399,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -37986,13 +37986,13 @@
         "sample_count": 4
       },
       {
-        "avg_rent_per_m2": 10.07,
-        "confidence": "low",
-        "estimated_rent": 997,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-428260002",
-        "match_level": "city_broad",
-        "rental_yield": 0.0443,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -38004,13 +38004,13 @@
         "sample_count": 0
       },
       {
-        "avg_rent_per_m2": 8.44,
-        "confidence": "low",
-        "estimated_rent": 818,
+        "avg_rent_per_m2": null,
+        "confidence": "none",
+        "estimated_rent": null,
         "listing_id": "era-430260055",
-        "match_level": "city_broad",
-        "rental_yield": 0.0351,
-        "sample_count": 3
+        "match_level": "none",
+        "rental_yield": null,
+        "sample_count": 0
       },
       {
         "avg_rent_per_m2": null,
@@ -38344,27 +38344,6 @@
       },
       {
         "active": true,
-        "area": 90,
-        "city": "Penafiel",
-        "description": "",
-        "floor": null,
-        "has_garage": false,
-        "has_inactive_since": false,
-        "id": "18942760",
-        "is_deleted": false,
-        "location": "Rua do Doutor Joaquim Silva Amorim, Rio Mau, Penafiel",
-        "neighborhood": "Rio Mau",
-        "price": 800,
-        "price_per_m2": null,
-        "property_type": "apartment",
-        "rent_price_per_m2": 8.89,
-        "source": "imovirtual",
-        "title": "Apartamento com 2 quartos - localizado em Penafiel Porto",
-        "typology": "T2",
-        "url": "https://www.imovirtual.com/pt/anuncio/apartamento-com-2-quartos-localizado-em-penafiel-porto-ID1htSo"
-      },
-      {
-        "active": true,
         "area": 112,
         "city": "Maia",
         "description": "",
@@ -38509,69 +38488,6 @@
         "title": "Apartamento T3 para arrendamento",
         "typology": "T3",
         "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1iABu"
-      },
-      {
-        "active": true,
-        "area": 37,
-        "city": "Maia",
-        "description": "",
-        "floor": null,
-        "has_garage": false,
-        "has_inactive_since": false,
-        "id": "19209003",
-        "is_deleted": false,
-        "location": "Travessa Dom João IV, Cidade da Maia, Maia",
-        "neighborhood": "Cidade da Maia",
-        "price": 800,
-        "price_per_m2": null,
-        "property_type": "apartment",
-        "rent_price_per_m2": 21.62,
-        "source": "imovirtual",
-        "title": "Estúdio - localizado em Vermoim Porto",
-        "typology": "T0",
-        "url": "https://www.imovirtual.com/pt/anuncio/estudio-localizado-em-vermoim-porto-ID1iB8D"
-      },
-      {
-        "active": true,
-        "area": 42,
-        "city": "Maia",
-        "description": "",
-        "floor": null,
-        "has_garage": false,
-        "has_inactive_since": false,
-        "id": "19239107",
-        "is_deleted": false,
-        "location": "Travessa do Souto, Cidade da Maia, Maia",
-        "neighborhood": "Cidade da Maia",
-        "price": 800,
-        "price_per_m2": null,
-        "property_type": "apartment",
-        "rent_price_per_m2": 19.05,
-        "source": "imovirtual",
-        "title": "Apartamento com 1 quartos - localizado em Maia Porto",
-        "typology": "T1",
-        "url": "https://www.imovirtual.com/pt/anuncio/apartamento-com-1-quartos-localizado-em-maia-porto-ID1iIYb"
-      },
-      {
-        "active": true,
-        "area": 28,
-        "city": "Maia",
-        "description": "",
-        "floor": null,
-        "has_garage": false,
-        "has_inactive_since": false,
-        "id": "19239579",
-        "is_deleted": false,
-        "location": "Praceta das Acácias, Cidade da Maia, Maia",
-        "neighborhood": "Cidade da Maia",
-        "price": 890,
-        "price_per_m2": null,
-        "property_type": "apartment",
-        "rent_price_per_m2": 31.79,
-        "source": "imovirtual",
-        "title": "Estúdio - localizado em Maia Porto",
-        "typology": "T0",
-        "url": "https://www.imovirtual.com/pt/anuncio/estudio-localizado-em-maia-porto-ID1iJ5N"
       },
       {
         "active": true,
@@ -40210,9 +40126,6 @@
       "18938267": {
         "has_raw": true
       },
-      "18942760": {
-        "has_raw": true
-      },
       "19038514": {
         "has_raw": true
       },
@@ -40232,15 +40145,6 @@
         "has_raw": true
       },
       "19206948": {
-        "has_raw": true
-      },
-      "19209003": {
-        "has_raw": true
-      },
-      "19239107": {
-        "has_raw": true
-      },
-      "19239579": {
         "has_raw": true
       },
       "19257946": {
@@ -40504,7 +40408,7 @@
       "city": "Penafiel",
       "fetched": 124,
       "price_changes": 1,
-      "rented": 1,
+      "rented": 0,
       "source": "imovirtual",
       "type": "buy"
     },
@@ -40512,7 +40416,7 @@
       "city": "Maia",
       "fetched": 710,
       "price_changes": 1,
-      "rented": 21,
+      "rented": 14,
       "source": "imovirtual",
       "type": "buy"
     },
@@ -40520,7 +40424,7 @@
       "city": "Ermesinde",
       "fetched": 23,
       "price_changes": 0,
-      "rented": 3,
+      "rented": 2,
       "source": "era",
       "type": "buy"
     },
@@ -40549,14 +40453,14 @@
     },
     {
       "city": "Penafiel",
-      "fetched": 6,
+      "fetched": 5,
       "price_changes": 1,
       "source": "imovirtual",
       "type": "rent"
     },
     {
       "city": "Maia",
-      "fetched": 88,
+      "fetched": 85,
       "price_changes": 1,
       "source": "imovirtual",
       "type": "rent"
